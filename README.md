@@ -1,4 +1,6 @@
 # @chirpie/mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-firefloco-chirpie-mcp-45b4375f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-firefloco-chirpie-mcp-45b4375f)
+
 
 **Most people should use the hosted server, not this package.** Chirpie (chirpie.ai) is the publishing connector for AI agents, and its MCP server is hosted at `https://chirpie.ai/mcp`: add it to your AI app, sign in, and your agent can post, thread and schedule to X/Twitter, Bluesky, LinkedIn, Threads, Mastodon, Instagram, Facebook and Telegram, with images and video on every network, drafts, comments and analytics. Nothing to install, no API key to paste, and always the current version.
 
